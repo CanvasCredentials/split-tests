@@ -1,0 +1,14 @@
+schema_version: 1
+
+tier: T1
+
+owners:
+  team: "@CanvasCredentials/Reviewers"
+  champion: "janos.suto@instructure.com"
+  slack: "#parch-badges-engineering"
+
+languages:
+  - go
+
+notes: |
+  Simple utility library to split test files into smaller chunks for more efficient parallel test execution in CI/CD.
